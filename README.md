@@ -48,7 +48,7 @@ https://freedns.afraid.org/menu/ \
 [heliohost](https://heliohost.org/) 社区免费Hosting \
 [freewha](https://freewha.com/) \
 [EU](https://nic.eu.org/) \
-[nic.zonu.org](https://nic.zonu.org/) 免费子域名（zonu.org / lo.mk / 0484848.xyz / 4242000.xyz），支持 DNS、DDNS、REST API、DNSSEC 与自动 TLS
+[nic.zonu.org](https://nic.zonu.org/) 免费子域名（最多 3 个，zonu.org / lo.mk / 0484848.xyz / 4242000.xyz，12 个月续期），支持 DNS、DDNS、REST API、DNSSEC、自动 TLS 与内置建站工具（3 个免费站点，不限页面）
 
 *<div align="right"><a href="#目录">回到目录 :maple_leaf: :cherries: :lemon: :strawberry: :peach: :eggplant: :pear: :corn: :tomato:</a></div>*
 ## p2p域名
